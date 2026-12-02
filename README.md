@@ -40,5 +40,6 @@
 <br/>
 
 <div align="center">
-  <!-- Monochrome Visitor Counter -->
-  <img src="
+  <!-- Monochrome GitHub Streak -->
+  <img src="https://streak-stats.demolab.com?user=harshitdwivedi9oo9-ship-it&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=A3A3A3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A3A3A3&hide_border=true" height="175" />
+</div>

@@ -7,8 +7,6 @@
 
 <div align="center">
   <!-- Monochrome Language Donut + GitHub Stats -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitdwivedi9oo9-ship-it&layout=donut&bg_color=0d1117&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff&hide_border=true" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api?username=harshitdwivedi9oo9-ship-it&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff&hide_border=true" height="175" />
 </div>
 
 <br/>

@@ -21,6 +21,7 @@ jobs:
           SETTING_JSON: monochrome.json
       - name: Commit & Push
         run: |
+          sed -i 's/<svg /<svg style="filter:grayscale(100%)" /' profile-3d-contrib/profile-customize.svg
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A

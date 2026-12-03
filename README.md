@@ -1,6 +1,6 @@
 <!-- Animated Monochrome Hero Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:161b22,100:21262d&height=200&section=header&text=HARSHIT%20DWIVEDI&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=CS%20(AI%20%26%20Quantum)%20%E2%80%A2%20Building%20Autonomous%20Systems&descAlignY=62&descColor=8b949e&animation=fadeIn" width="100%" alt="Harshit Dwivedi Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=200&section=header&text=HARSHIT%20DWIVEDI&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=CS%20AI%20and%20Quantum%20-%20Building%20Autonomous%20Systems&descAlignY=62&descColor=8b949e&animation=fadeIn" width="100%" alt="Harshit Dwivedi Header" />
 </p>
 
 <!-- Animated Typing Tagline -->

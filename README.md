@@ -72,9 +72,7 @@
 </p>
 
 <!-- Animated Monochrome Contribution Snake -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/harshitdwivedi9oo9-ship-it/harshitdwivedi9oo9-ship-it/output/github-snake-dark.svg" width="100%" alt="Monochrome Contribution Snake" />
-</p>
+<img src="https://raw.githubusercontent.com/harshitdwivedi9oo9-ship-it/harshitdwivedi9oo9-ship-it/output/github-snake-dark.svg" width="100%" alt="Monochrome Contribution Snake" />
 
 <!-- Monochrome Streak Stats -->
 <p align="center">
